@@ -1,0 +1,9 @@
+{
+  "name": "zapply",
+  "version": "1.0.0",
+  "description": "Zapply – Chrome extension. Load as unpacked extension in Chrome.",
+  "private": true,
+  "scripts": {
+    "dev": "echo Load this folder in Chrome: chrome://extensions -> Developer mode -> Load unpacked -> select autofill-extension"
+  }
+}
